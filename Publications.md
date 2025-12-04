@@ -14,10 +14,10 @@ DOI:https://doi.org/10.5281/zenodo.17766775
 ---
 
 ## Google Scholar  
-https://scholar.google.com/jojivalli
+https://scholar.google.com/citations?user=RAP1XAUAAAAJ&hl=en
 
 ## Zenodo Profile  
-https://zenodo.org/valli1972
+https://doi.org/10.5281/zenodo.17766891
 
 ## Researchgate Profile 
 https://www.researchgate.net/profile/Joji-Valli-2?ev=hdr_xprf
