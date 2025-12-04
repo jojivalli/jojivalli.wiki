@@ -2,7 +2,7 @@
 
 This wiki serves as the official knowledge base for the research, theory development, and publications of **Dr. Joji Valli**, creator of:
 
-👉 Read full NEBT overview → [[[Innerbloomwebsite](https://www.innerbloomtherapy.in/)]]
+👉 Read full NEBT overview → NEBT&IBT(https://www.innerbloomtherapy.in/)]]
 
 - **Neuro Emotional Bloom Theory (NEBT)**
 - **Inner Bloom Therapy (IBT)**
